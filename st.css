@@ -1,0 +1,135 @@
+#logo img{
+  border-radius: 500%;
+  height: 100px;
+  width: 200;
+  cursor: pointer;
+}
+.nav{
+	display: flex;
+	justify-content: space-between;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+}
+.item ul{
+  display: flex;
+  gap: 10%;
+}
+#logo{
+	display: flex;
+	align-items: center;
+	cursor: pointer;
+}
+#logo h1{
+	font-size: 220%;
+}
+.item ul li{
+	list-style: none;
+	margin-right: 100px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding-right: 25px;
+}
+.heroh2{
+	margin-left: 26%;
+	width: 30%;
+	padding: 3%;
+	box-shadow: 0 0 20px;
+	border-radius: 20px;
+}
+.hero p{
+	margin-left: 5%;
+}
+.heroh22{
+	margin-left: 32%;
+	padding: 3%;
+	box-shadow: 0 0 20px;
+	width: 20%;
+	border-radius: 20px;
+}
+.footer{
+	margin-left: 2%;
+	padding: 3%;
+	box-shadow: 0 0 20px;
+	border-radius: 20px;
+	width: 90%;
+}
+.hero ul li{
+	margin-left: 5%;
+}
+.home{
+	padding: 3%;
+	background-color:yellowgreen ;
+	border-radius: 20px;
+	box-shadow: 0 0 20px;
+}
+.hx{
+	margin-left: 10%;
+	margin-top: 10%;
+	font-size: 200%;
+}
+.box1{
+  margin-left: 5%;
+}
+.box1 h2{
+	margin-left: 20%;
+}
+.contact-box{
+	margin-left: 20%;
+	font-size: 200%;
+	padding: 10%;
+	box-shadow: 0 0 20px;
+	width: 50%;
+	border-radius: 20px;
+}
+.footer{
+	margin-top: 20px;
+}
+ul li{
+	cursor: pointer;
+	transition: 0.3s;
+}
+ul li:hover{
+	transform:scale(1.1) ;
+}
+@media (max-width: 600px) {
+  /* ১. নেভবার ও মেনু ফোনের স্ক্রিনে ফিট করার জন্য */
+  .nav {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 12px !important;
+    background-color: #ffffff !important;
+    padding: 10px !important;
+  }
+
+  .item ul {
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 15px !important;
+    justify-content: center !important;
+  }
+
+  /* ২. লোগো একটু ছোট করার জন্য */
+  #logo img {
+    width: 45px !important;
+    height: 45px !important;
+  }
+  #lg {
+    font-size: 22px !important;
+  }
+
+  /* ৩. Welcome এবং Rules বক্সটি চাপা না হয়ে সুন্দরভাবে মাঝখানে বসানোর জন্য */
+  .hero h2 {
+    width: 90% !important;
+    max-width: 100% !important;
+    margin: 15px auto !important;
+    padding: 15px !important;
+    font-size: 20px !important;
+    text-align: center !important;
+  }
+
+  .hero {
+    padding: 10px !important;
+  }
+}
